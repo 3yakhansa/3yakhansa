@@ -58,9 +58,9 @@ I enjoy building websites and AI services, and I like learning new things throug
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/triya-khairun-nisa-51340b326) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/3ya_khairun) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:3yanisa@gmail.com)
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=3yakhansa&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![Streak](https://nirzak-streak-stats.vercel.app/?user=3yakhansa&theme=gruvbox&hide_border=false)<br/>
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=3yakhansa&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=3yakhansa&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![Streak](https://streak-stats.demolab.com/?user=3yakhansa&theme=gruvbox&hide_border=false)<br/>
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=3yakhansa&theme=gruvbox&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![Visitor count](https://visitcount.itsvg.in/api?id=3yakhansa&icon=1&color=8)](https://visitcount.itsvg.in)
+![Profile views](https://komarev.com/ghpvc/?username=3yakhansa&label=Profile%20views&color=1F6FB2&style=for-the-badge)
